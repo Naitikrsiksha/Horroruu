@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Tide of Ash</title><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"}}</script></head><body>
+<div id="vig"></div><div id="slats" hidden></div>
+<div id="hud" hidden><p id="hint"></p><p id="prompt"></p><i id="batt"></i></div>
+<div id="touch" hidden><div id="stick"></div><button data-k="KeyF">Light</button><button data-k="KeyC">Crouch</button><button data-k="KeyE">Use</button><button data-k="Escape">Pause</button></div>
+<div id="term" hidden><h2>Sea-gate terminal</h2><div id="stage"></div><button id="abort">Leave terminal (Q)</button></div>
+<div id="menu"><h1>Tide of Ash</h1><p id="msg">Restore two relays. Break the sea-gate code. Do not let the Warden reach you.<br>Headphones recommended.</p>
+<select id="q"><option value="low">Low quality</option><option value="med">Medium quality</option><option value="high">High quality</option></select>
+<button id="go">Enter manor</button></div>
+<button id="mute">Sound on</button>
+<script type="module" src="game.js"></script></body></html>

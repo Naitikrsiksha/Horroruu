@@ -1,0 +1,16 @@
+*{box-sizing:border-box;margin:0;user-select:none}html,body{height:100%;overflow:hidden;background:#000;color:#cfd8d6;font:16px Georgia,serif;touch-action:none}
+canvas{display:block}[hidden]{display:none!important}
+#vig,#slats,#menu{position:fixed;inset:0}#vig{pointer-events:none;background:radial-gradient(transparent 35%,#000 105%)}
+#slats{pointer-events:none;background:repeating-linear-gradient(90deg,#050302 0 11vw,transparent 11vw 13vw)}
+#menu{display:flex;flex-direction:column;gap:16px;align-items:center;justify-content:center;text-align:center;padding:20px;background:#02070a99}
+h1{font-size:clamp(40px,11vw,96px);font-weight:400;letter-spacing:.04em}
+button,select{font:inherit;color:#d9e4df;background:#0b1a1ecc;border:1px solid #5d7d78;padding:10px 18px}
+#mute{position:fixed;right:8px;top:8px;font-size:12px}
+#hint{position:fixed;left:12px;top:12px;max-width:60vw;font-style:italic}
+#prompt{position:fixed;left:0;right:0;bottom:24%;text-align:center;pointer-events:none}
+#batt{position:fixed;left:50%;bottom:8px;height:2px;background:#d8c48a}
+#stick{position:fixed;left:30px;bottom:30px;width:110px;height:110px;border:1px solid #fff4;border-radius:50%}
+#touch button{position:fixed;right:14px;width:76px;padding:12px 0}
+#touch button:nth-of-type(1){bottom:200px}#touch button:nth-of-type(2){bottom:140px}#touch button:nth-of-type(3){bottom:70px}#touch button:nth-of-type(4){top:56px}
+#term{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(92vw,420px);max-height:92vh;overflow:auto;padding:16px;background:#031008e6;border:2px solid #3f7;color:#8f9;font-family:"Courier New",monospace;text-align:center}
+#stage>*{margin:8px 3px}input[type=range]{width:100%}
